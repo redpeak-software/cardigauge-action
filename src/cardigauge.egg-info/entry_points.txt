@@ -1,0 +1,3 @@
+[console_scripts]
+cardigauge = cardigauge.cli:main
+cardigauge-mcp = cardigauge.mcp_server:main

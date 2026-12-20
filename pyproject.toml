@@ -1,0 +1,52 @@
+[build-system]
+requires = ["setuptools>=77.0.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cardigauge"
+version = "1.0.1"
+description = "Offline OpenTelemetry, Prometheus, Datadog, and PromQL cardinality risk gate (CLI + stdio MCP server)"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+authors = [
+  { name = "Red Peak Software LLC", email = "support@redpeaksoftware.com" },
+]
+keywords = [
+  "opentelemetry",
+  "prometheus",
+  "datadog",
+  "promql",
+  "cardinality",
+  "observability",
+  "finops",
+  "mcp",
+]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: System :: Monitoring",
+  "Topic :: Software Development :: Quality Assurance",
+]
+dependencies = []
+
+[project.scripts]
+cardigauge = "cardigauge.cli:main"
+cardigauge-mcp = "cardigauge.mcp_server:main"
+
+[project.urls]
+Homepage = "https://redpeaksoftware.com/otel-check"
+Store = "https://redpeaksoftware.itch.io/cardigauge-cardinality-guard"
+Organization = "https://github.com/redpeak-software"
+Apify = "https://apify.com/redpeaksoftware/"
+
+[tool.setuptools.packages.find]
+where = ["src"]
