@@ -85,8 +85,11 @@ Example MCP client configuration:
 
 ## Browser Checker & Automation Tools
 
-- Try the browser-side OpenTelemetry cardinality checker: [https://redpeaksoftware.com/otel-check](https://redpeaksoftware.com/otel-check)
-- Offline bundle & team guides on itch.io: [https://redpeaksoftware.itch.io/cardigauge-cardinality-guard](https://redpeaksoftware.itch.io/cardigauge-cardinality-guard)
+- Try the browser-side OpenTelemetry cardinality checker (`connect-src 'none'`): [https://redpeaksoftware.com/otel-check](https://redpeaksoftware.com/otel-check)
+- Offline bundle & team guides on itch.io (`$29` one-time): [https://redpeaksoftware.itch.io/cardigauge-cardinality-guard](https://redpeaksoftware.itch.io/cardigauge-cardinality-guard)
+- Read the OTel & Prometheus cardinality CI playbook on DEV.to: [Why Datadog & Grafana Cloud Bills Explode Overnight](https://dev.to/redpeaksoftware/why-datadog-grafana-cloud-bills-explode-overnight-catching-high-cardinality-opentelemetry--7e0)
+- **Cloud Warehouse FinOps (Live):** [QueryTroll Founding Team (`$199/mo` / `$1,990/yr` via Paddle)](https://querytroll.com/pricing) — zero-credential Snowflake & BigQuery SQL/dbt PR cost gate ([Free MIT GitHub Action](https://github.com/marketplace/actions/querytroll-sql-cost-gate) · [`querytroll-go`](https://github.com/redpeak-software/querytroll-go))
+- **Free Browser MCP & `SKILL.md` Security Scanner:** [https://redpeaksoftware.com/mcp-audit](https://redpeaksoftware.com/mcp-audit) · `pip install -U canarycell && canarycell scan-skills`
 - Explore Red Peak Software automation actors on Apify: [https://apify.com/redpeaksoftware/](https://apify.com/redpeaksoftware/)
 - Browse Red Peak Software open-source Actions on GitHub: [https://github.com/redpeak-software](https://github.com/redpeak-software)
 
